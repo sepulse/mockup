@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724">
+  <!-- Match the sky in ramadan.webp so both layers share the same crop and zoom. -->
+  <defs>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fffef2"/>
+      <stop offset=".16" stop-color="#fff9dd" stop-opacity=".95"/>
+      <stop offset=".32" stop-color="#ffedbc" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#ffe7ae" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    circle {
+      fill: url(#glow);
+      animation: twinkle 4.8s ease-in-out infinite;
+    }
+    circle:nth-child(2n) { animation-duration: 6.3s; }
+    circle:nth-child(3n) { animation-duration: 5.5s; }
+    @media (max-width: 1350px) {
+      circle { r: 12px; }
+      circle:nth-child(3n) { r: 15px; }
+    }
+    @keyframes twinkle {
+      0%, 78%, 100% { opacity: .06; }
+      38% { opacity: .95; }
+    }
+  </style>
+  <circle cx="787" cy="39" r="7" style="animation-delay:-1s"/>
+  <circle cx="900" cy="81" r="9" style="animation-delay:-4.4s"/>
+  <circle cx="971" cy="61" r="6" style="animation-delay:-2s"/>
+  <circle cx="1065" cy="68" r="8" style="animation-delay:-.4s"/>
+  <circle cx="1142" cy="43" r="7" style="animation-delay:-3s"/>
+  <circle cx="1181" cy="159" r="8" style="animation-delay:-1.7s"/>
+  <circle cx="1213" cy="22" r="6" style="animation-delay:-.6s"/>
+  <circle cx="1270" cy="51" r="8" style="animation-delay:-2.7s"/>
+  <circle cx="1326" cy="32" r="6" style="animation-delay:-4s"/>
+  <circle cx="1363" cy="113" r="9" style="animation-delay:-.9s"/>
+  <circle cx="1399" cy="62" r="7" style="animation-delay:-2.2s"/>
+  <circle cx="1477" cy="47" r="8" style="animation-delay:-3.6s"/>
+  <circle cx="1597" cy="31" r="6" style="animation-delay:-1.4s"/>
+  <circle cx="1654" cy="84" r="9" style="animation-delay:-2.3s"/>
+  <circle cx="1746" cy="126" r="7" style="animation-delay:-.3s"/>
+  <circle cx="1410" cy="164" r="6" style="animation-delay:-4.5s"/>
+  <circle cx="1102" cy="120" r="6" style="animation-delay:-.8s"/>
+</svg>

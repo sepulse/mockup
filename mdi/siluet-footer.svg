@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-300 0 600 150">
+  <defs>
+    <path id="tower" d="M-5 0v-83l-3-6h3v-13l-2-3 7-17 7 17-2 3v13h3l-3 6V0Z"/>
+    <path id="dome" d="M-73 0v-31Q-77-58-44-75Q-4-94-2-101L0-115 2-101Q4-94 44-75Q77-58 73-31V0Z"/>
+    <g id="wing">
+      <use href="#tower" transform="translate(87 150) scale(.88)"/>
+      <use href="#dome" transform="translate(98 150) scale(.62)"/>
+      <use href="#tower" transform="translate(157 150) scale(.65)"/>
+      <use href="#dome" transform="translate(168 150) scale(.46)"/>
+      <use href="#dome" transform="translate(219 150) scale(.32)"/>
+      <use href="#tower" transform="translate(243 150) scale(.4)"/>
+      <use href="#dome" transform="translate(251 150) scale(.23)"/>
+      <use href="#dome" transform="translate(279 150) scale(.17)"/>
+    </g>
+  </defs>
+  <g fill="#78b79e">
+    <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+    <use href="#dome" y="150"/>
+    <path d="M-1 40V26A12 12 0 0 1 0 2A10 10 0 1 0 12 16Q10 25 1 26V40Z" />
+    <path d="m5 6 1.5 4 4 .2-3 2.5 1 4-3.5-2.4-3.5 2.4 1-4-3-2.5 4-.2Z"/>
+  </g>
+</svg>
