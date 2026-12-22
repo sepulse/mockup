@@ -29,3 +29,5 @@ grid.onclick=e=>{
   find('dialog p').textContent=find('.schedule-filters [aria-pressed=true]').textContent+' · '+day.getAttribute('aria-label');
   find('dialog').showModal();
 };
+
+find('#panel-preview').onclick=()=>find('#panel-note').showModal();
